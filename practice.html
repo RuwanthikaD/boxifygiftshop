@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- import font for all content  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- import font for paragraph   -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- link bootstrap-5  -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+    <title>BoxifyGift</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+
+            /* add all the element inside of box  */
+            box-sizing: border-box;
+            font-family: 'Playfair Display', serif;
+        }
+
+
+        .hero-img {
+            background-image: url(images/red-glitter.jpg);
+            background-size: cover;
+            width: 100%;
+            max-width: 100%;
+            height: 600px;
+            background-repeat: no-repeat;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            z-index: -1;
+        }
+
+        nav {
+
+            /* nav bar width , height and background color   */
+            width: 100%;
+            height: 75px;
+            background-color: rgb(24, 24, 24);
+
+            /* logo image center */
+            align-items: center;
+
+
+            /* nav bar groups separate with space  */
+            display: flex;
+            justify-content: space-between;
+
+            /* navbar fixed */
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 9999;
+
+        }
+
+
+
+        ul {
+
+            /* remove buttlets from ul  */
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+
+            /* invisible all content out of the box  */
+            overflow: hidden;
+
+            /* display: flex; */
+            /* justify-content: flex-end; */
+
+        }
+
+        ul li {
+            /* navbar spread horizontally  */
+            float: left;
+
+            /* add space for li  */
+            padding: 14px 16px;
+
+            /* add margin among li  */
+            margin: 5px;
+
+
+        }
+
+        ul li a {
+            /* dispaly every link as block  */
+            display: block;
+
+            /* remove underline from link  - a tag */
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+
+        }
+
+        button {
+            margin: 8px;
+            padding: 10px 20px;
+            background-color: rgb(145, 6, 27);
+            border: none;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(223, 31, 31, 0.2);
+            font-weight: 600;
+        }
+
+        button:hover {
+            transform: scale(1.25);
+            transition: transform 0.3s;
+        }
+
+        .logo img {
+            padding: 0;
+            width: 180px;
+            height: 75x;
+            margin-left: 10px;
+            margin-top: 5px;
+        }
+
+        .header {
+
+            color: white;
+            margin: 75px;
+            font-size: 1.5rem;
+            margin-left: 350px;
+            z-index: 1;
+            position: absolute;
+            top: 100px;
+
+        }
+
+        .header h1 {
+            margin-left: 200px;
+            font-size: 2.5rem;
+            font-weight: 700;
+
+            /* text-align: left; */
+            display: flex;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .header p {
+            margin-top: 15px;
+            font-size: 1rem;
+            text-align: left;
+            display: flex;
+            justify-content: center;
+            margin-left: 220px;
+            font-family: 'Raleway', sans-serif;
+
+        }
+
+        .text-head {
+            color: rgb(219, 184, 10);
+            font-weight: 700;
+
+        }
+
+        .butn {
+            border-radius: 30px;
+            font-size: .875rem;
+            padding: 12px 30px;
+        }
+
+        .order-btn {
+
+            margin-left: 800px;
+            padding: 12px 30px;
+            font-weight: 700;
+            z-index: 1;
+            position: absolute;
+            top: 450px;
+
+        }
+
+
+        .order-btn a {
+            text-decoration: none;
+            color: white;
+        }
+
+        div .gift-box {
+            width: 20%;
+            margin-left: 50px;
+            display: flex;
+            justify-content: left to right;
+
+
+        }
+
+        .gift-box p {
+            color: gray;
+        }
+
+        .gift-box img {
+            border-radius: 15px;
+            height: 200px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            margin: 38px;
+
+        }
+
+        .section-one-text {
+            text-align: center;
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        .box-one,
+        .box-two,
+        .box-three {
+            text-align: center;
+            font-family: 'Raleway', sans-serif;
+            margin-bottom: 50px;
+            cursor: pointer;
+        }
+
+        .box-one img:hover,
+        .box-two img:hover,
+        .box-three img:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s;
+        }
+
+
+
+        .sec-two-image img {
+            border-radius: 30px;
+            margin-top: 50px;
+            position: absolute;
+            left: 650px;
+            opacity: 0.6;
+        }
+
+        .about-heading {
+            position: absolute;
+
+            margin-top: 50px;
+            font-family: 'Playfair Display', serif;
+            left: 100px;
+            font-size: 2rem;
+
+        }
+
+        .about-description {
+            width: 40%;
+            margin-top: 50px;
+            margin-left: 50px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: rgb(138, 7, 7);
+            margin-left: 50px;
+        }
+
+        h5 {
+            font-family: 'Playfair Display', serif;
+            margin-top: 20px;
+            color: rgb(219, 184, 10);
+            margin-left: 50px;
+        }
+
+        p {
+            line-height: 30px;
+            margin-left: 50px;
+        }
+
+        body {
+
+            overflow: auto;
+        }
+
+        h6 {
+            margin-left: 50px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <!-- add logo for navbar  -->
+
+        <div class="logo">
+            <img src="images/logo1.png" alt="Logo">
+        </div>
+
+
+        <!-- nav bar create  -->
+        <ul>
+
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Contact us</a></li>
+
+            <!-- add button -->
+            <button class="butn">Sign in</button>
+            <button class="butn">Sign up</button>
+        </ul>
+
+    </nav>
+
+
+    <header>
+
+        <!-- main content image -->
+        <div class="hero-img">
+
+        </div>
+
+        <!-- main content text -->
+        <div class="header">
+
+            <h1>We Create A Value For Your
+                <h1 class="text-head"> Emotions...!</h1>
+                <p>Every gift tells a story. We turn your emotions
+                    into meaningful creations that speak from the heart. Discover gifts that express love, joy, and
+                    unforgettable memories.Where emotions meet elegance. Our curated gifts turn your feelings into
+                    timeless treasures that leave a lasting impression"</p>
+        </div>
+
+        <!-- main content order button  -->
+        <button class="order-btn butn"><a href="#contact">Order Now >></a></button>
+    </header>
+
+
+    <!-- section one start  -->
+
+    <section>
+
+        <div class="section-one-text">
+            <!-- <h2 style="text-align: center; margin-top: 50px; margin-bottom: 30px;"> -->
+            <h2>Surprise Your Loved Ones With A Perfect
+                <span class="text-head"> Gift Box..! </span>
+            </h2>
+        </div>
+
+
+        <h5>Your Favourite Selection</h5>
+
+        <div class="gift-card">
+            <div class="gift-box">
+
+                <div class="box-one">
+                    <img src="images/dark-style-valentines-day-celebration.jpg" alt="Gift Box 1" width="300px"
+                        height="400px">
+                    <h3>Valentine's Special Box</h3>
+                    <p>A romantic gift box filled with love-themed surprises to make your special someone's day
+                        unforgettable.</p>
+                </div>
+
+                <div class="box-two">
+                    <img src="images/graduation.jpg" alt="Gift Box 2" width="300px" height="400px">
+                    <h3>Birthday Gift Box</h3>
+                    <p>A delightful birthday gift box filled with joy and surprises to make their day extra special</p>
+                </div>
+
+                <div class="box-three">
+                    <img src="images/anniversary.jpg" alt="Gift Box 3" width="300px" height="400px">
+                    <h3>Anniversary Special Box</h3>
+                    <p>A thoughtful anniversary gift box filled with cherished memories and heartfelt surprises to
+                        celebrate your love.</p>
+
+                </div>
+
+
+            </div>
+
+
+
+    </section>
+
+
+    <!-- section -two -start  -->
+
+    <div class="sec-two" style="margin-left: 20px;">
+        <h5>Best Selling Gift Boxes</h5>
+        <h6>Packed with love</h6>
+    </div>
+
+
+
+    <div class="sec-two-image">
+        <img src="images/bday.jpg" alt="Section Two Image" width="40%" height="500px">
+    </div>
+
+    <h2 style="margin-left: 170px;color: rgb(138, 7, 7);">About Boxify..</h2>
+    <div class="sec-two-text">
+
+
+        <div class="about-description" style="margin-top: 50px;">
+            <h5>🌸 Elegant & Emotional,</h5>
+
+            <p>At our gift shop, we believe every gift carries a feeling.
+                We handpick and craft thoughtful items that help you express love, appreciation, and joy in the most
+                meaningful way. From special celebrations to simple moments, our mission is to add beauty and emotion to
+                every gift you share.</p>
+
+            <h5> 💛 Warm & Friendly</h5>
+
+            <p> We are a small team with a big passion for gifting.
+                Our shop brings together unique, high-quality items designed to make your loved ones smile. Whether it’s
+                a
+                birthday, anniversary, or just a little “thinking of you,” we’re here to help you choose the perfect
+                gift
+                for every occasion.</p>
+
+            <h5> 🎁 Creative & Modern</h5>
+
+            <p> Our gift shop is built on creativity, care, and connection.
+                We offer a curated collection of personalized and handcrafted gifts made to celebrate life’s beautiful
+                moments. Every product is selected with attention to detail to ensure you find something truly special
+                and
+                meaningful</p>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
